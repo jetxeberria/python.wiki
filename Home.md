@@ -31,3 +31,9 @@ jupyter notebook
 
 Automatically there is gonna be opened a web page with the contents of that directory and the notebooks there present will become interactive notebook.
 
+## Tutorials
+
+* SciPy
+Inspect of skimage module: [skimage-tutorials](https://github.com/scikit-image/skimage-tutorials)  
+[Youtube SciPy 2015](https://www.youtube.com/watch?v=olb7R1cuzyU&t=103s)
+
