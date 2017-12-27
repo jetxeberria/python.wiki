@@ -6,6 +6,10 @@ Welcome to the python wiki!
 
 ### Matplotlib
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
+- Pyplot, quit axis from a image:
+```
+plt.axis('off')
+```
 
 ### Numpy
 Easy treatment of arrays
