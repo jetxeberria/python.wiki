@@ -8,27 +8,89 @@ Welcome to the python wiki!
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
 - Pyplot, start suggested configuration
 ```
+from matplotlib import pyplot as plt
 plt.rcParams["image.interpolation"] = "none"
 plt.rcParams["image.cmap"] = "gray"
 ```
 
 - Pyplot, quit axis from a image:
 ```
+from matplotlib import pyplot as plt
 plt.axis('off')
+```
+
+- Pyplot, plot 4 graphs in a figure
+
+```
+from matplotlib import pyplot as plt
+import numpy as np
+
+linear_seq = np.linspace(0, 1, 2500).reshape((50,50))
+fig, axes = plt.subplots(2,2, figsize=(20,20))
+ax0 = axes[0, 0]
+ax1 = axes[0, 1]
+ax2 = axes[1, 0]
+ax3 = axes[1, 1]
+
+ax0.imshow(linear_seq, cmap='gray')
+ax0.set_title('cmap = gray')
+ax1.imshow(linear_seq, cmap='cool')
+ax1.set_title('cmap = cool')
+ax2.imshow(linear_seq, cmap='pink')
+ax2.set_title('cmap = pink')
+ax3.imshow(linear_seq, cmap='Greens')
+ax3.set_title('cmap = Greens')
+
+plt.show()
 ```
 
 ### Numpy
 Easy treatment of arrays
 - To create arrays
 ```
+import numpy as np
 my_array = np.array([[False, True],[True, False]], dtype=bool)
 ```
 
 - To show full arrays
 ```
-import numpy
-numpy.set_printoptions(threshold=numpy.nan)
+import numpy as np
+np.set_printoptions(threshold=numpy.nan)
 ```
+
+- To count the number of elements of each value in an array
+```
+import numpy as np
+my_array = np.array([[1, 2, 4, 5, 6],[3, 5, 3, 2, 7],[1, 4, 6, 2, 9]])
+unique, counts = np.unique(my_array, return_counts=True)
+print "unique: ", unique
+print "counts: ", counts
+```
+```
+Output:
+> unique:  [1 2 3 4 5 6 7 9]
+> counts:  [2 3 2 2 2 2 1 1]
+```
+
+- Manage lists as arrays and transpose it to a better view (from the previous example).
+```
+print np.asarray((unique, counts)).T
+```
+```
+Output:
+> [[1 2]
+> [2 3]
+> [3 2]
+> [4 2]
+> [5 2]
+> [6 2]
+> [7 1]
+> [9 1]]
+```
+
+### Skimage
+Provides a bunch of tools to manipulate pictures
+
 
 ## Utilities
 
