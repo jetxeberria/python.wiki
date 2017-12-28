@@ -33,7 +33,7 @@ numpy.set_printoptions(threshold=numpy.nan)
 ## Utilities
 
 ### Use of Jupyter
-Use to create notebooks that mix code and text in an interactive mode, based on Ipython.
+* Used to create notebooks that mix code and text in an interactive mode, based on Ipython.
 To execute it, go to the directory where the notebooks (.ipynb) are stored and type:
 ```
 jupyter notebook
@@ -41,9 +41,14 @@ jupyter notebook
 
 Automatically there is gonna be opened a web page with the contents of that directory and the notebooks there present will become interactive notebook.
 
-### Modules
-#### Find module in disk
-##### Non-built-in modules: 
+* Functions help: Place the cursor in a function and press "**Shift + Tab**"
+  * 1 press - Inline explanation
+  * 2 press - Inline extended explanation
+  * 4 press - In document full explanation
+
+## Modules
+### Find module in disk
+#### Non-built-in modules: 
 ```
 import module
 import inspect
@@ -51,7 +56,7 @@ inspect.getfile(module)
 ```
 Usually it is in: "/usr/local/lib/python2.7/dist-packages/module/\_\_init\_\_.pyc"
 
-##### Built-in modules:
+#### Built-in modules:
 ```
 import datetime
 import inspect
@@ -64,7 +69,7 @@ Output:
 * If it has not been installed Python from source then it is not possible to locate built-in functions as they are already compiled from some .c files. The full source can be checked at Mercurial > cpython:
 [Mercurial > cpython](https://hg.python.org/cpython/file/2.7/Modules)
 
-#### Environment
+### Environment
 * *sys.path* is a variable of module *sys* that contains the list of directories which will be searched for modules at runtime
 ```
 import sys
