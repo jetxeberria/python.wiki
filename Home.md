@@ -41,6 +41,46 @@ jupyter notebook
 
 Automatically there is gonna be opened a web page with the contents of that directory and the notebooks there present will become interactive notebook.
 
+### Modules
+#### Find module in disk
+##### Non-built-in modules: 
+```
+import module
+import inspect
+inspect.getfile(module)
+```
+Usually it is in: "/usr/local/lib/python2.7/dist-packages/module/\_\_init\_\_.pyc"
+
+##### Built-in modules:
+```
+import datetime
+import inspect
+inspect.getfile(datetime)
+```
+```
+Output:
+> TypeError: <module 'datetime' (built-in)> is a built-in module
+```
+* If it has not been installed Python from source then it is not possible to locate built-in functions as they are already compiled from some .c files. The full source can be checked at Mercurial > cpython:
+[Mercurial > cpython](https://hg.python.org/cpython/file/2.7/Modules)
+
+#### Environment
+* *sys.path* is a variable of module *sys* that contains the list of directories which will be searched for modules at runtime
+```
+import sys
+sys.path
+```
+
+* Execute it from linux terminal without joining the interactive python by typing:
+```
+python -c 'import sys; print "\n".join(sys.path)'
+```
+* Check which modules are built in by typing in Python or Ipython:
+```
+import sys
+sys.builtin_module_names
+```
+
 ## Tutorials
 
 * SciPy
