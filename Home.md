@@ -6,6 +6,12 @@ Welcome to the python wiki!
 
 ### Matplotlib
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
+- Pyplot, start suggested configuration
+```
+plt.rcParams["image.interpolation"] = "none"
+plt.rcParams["image.cmap"] = "gray"
+```
+
 - Pyplot, quit axis from a image:
 ```
 plt.axis('off')
