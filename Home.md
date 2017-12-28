@@ -71,7 +71,7 @@ Output:
 > unique:  [1 2 3 4 5 6 7 9]
 > counts:  [2 3 2 2 2 2 1 1]
 ```
-
+Note: The **numpy.unique** command only works for regular ndarrays
 - Manage lists as arrays and transpose it to a better view (from the previous example).
 ```
 print np.asarray((unique, counts)).T
