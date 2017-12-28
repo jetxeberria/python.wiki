@@ -58,7 +58,7 @@ import numpy as np
 np.set_printoptions(threshold=numpy.nan)
 ```
 
-- To count the number of elements of each value in an array
+- **numpy.unique**: To count the number of elements of each value in an array
 ```
 import numpy as np
 my_array = np.array([[1, 2, 4, 5, 6],[3, 5, 3, 2, 7],[1, 4, 6, 2, 9]])
@@ -87,6 +87,35 @@ Output:
 > [7 1]
 > [9 1]]
 ```
+- **numpy.nonzero**: To get index of nonzero elements. Combined with boolean operations can be used for easy access of desired pixels.
+```
+from matplotlib import pyplot as plt
+import numpy as np
+
+linear_seq = np.linspace(0, 1, 2500).reshape((50,50))
+initial_seq = np.nonzero(linear_seq < 0.5)
+print "initial sequence indexes: ", initial_seq
+```
+```
+Output:
+initial sequence indexes: (array([ 0,  0,  0, ..., 24, 24, 24]), array([ 0,  1,  2, ..., 47, 48, 49]))
+```
+Now it can be easy to suppress that section of the sequence
+```
+
+fig, (ax0, ax1) = plt.subplots(1,2)
+ax0.imshow(linear_seq)
+ax0.set_title("linear sequence")
+modified_seq = linear_seq
+modified_seq[initial_seq]=0
+ax1.imshow(modified_seq)
+ax1.set_title("init seq removed")
+```
+* Save a image to a file
+```
+plt.savefig("/path/to/file")
+```
+![Generated image](https://github.com/jetxeberria/python/blob/master/image.jpg)
 
 ### Skimage
 Provides a bunch of tools to manipulate pictures
