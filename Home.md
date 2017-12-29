@@ -2,26 +2,44 @@ Welcome to the python wiki!
 
 # Python
 
+## Usage
+
+### Import
+
+Import built-in libraries:
+```python
+import matplotlib
+```
+Import module from a built-in library and assign it a global name:
+```python
+from matplotlib import pyplot as plt
+```
+For multiple modules
+```python
+from matplotlib import pyplot as plt, colors as clr, dates
+```
+ 
+
 ## Libraries
 
 ### Matplotlib
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
 - Pyplot, start suggested configuration
-```
+```python
 from matplotlib import pyplot as plt
 plt.rcParams["image.interpolation"] = "none"
 plt.rcParams["image.cmap"] = "gray"
 ```
 
 - Pyplot, quit axis from a image:
-```
+```python
 from matplotlib import pyplot as plt
 plt.axis('off')
 ```
 
 - Pyplot, plot 4 graphs in a figure
 
-```
+```python
 from matplotlib import pyplot as plt
 import numpy as np
 
@@ -47,36 +65,36 @@ plt.show()
 ### Numpy
 Easy treatment of arrays
 - To create arrays
-```
+```python
 import numpy as np
 my_array = np.array([[False, True],[True, False]], dtype=bool)
 ```
 
 - To show full arrays
-```
+```python
 import numpy as np
 np.set_printoptions(threshold=numpy.nan)
 ```
 
 - **numpy.unique**: To count the number of elements of each value in an array
-```
+```python
 import numpy as np
 my_array = np.array([[1, 2, 4, 5, 6],[3, 5, 3, 2, 7],[1, 4, 6, 2, 9]])
 unique, counts = np.unique(my_array, return_counts=True)
 print "unique: ", unique
 print "counts: ", counts
 ```
-```
+```python
 Output:
 > unique:  [1 2 3 4 5 6 7 9]
 > counts:  [2 3 2 2 2 2 1 1]
 ```
 Note: The **numpy.unique** command only works for regular ndarrays
 - Manage lists as arrays and transpose it to a better view (from the previous example).
-```
+```python
 print np.asarray((unique, counts)).T
 ```
-```
+```python
 Output:
 > [[1 2]
 > [2 3]
@@ -88,7 +106,7 @@ Output:
 > [9 1]]
 ```
 - **numpy.nonzero**: To get index of nonzero elements. Combined with boolean operations can be used for easy access of desired pixels.
-```
+```python
 from matplotlib import pyplot as plt
 import numpy as np
 
@@ -96,7 +114,7 @@ linear_seq = np.linspace(0, 1, 2500).reshape((50,50))
 initial_seq = np.nonzero(linear_seq < 0.5)
 print "initial sequence indexes: ", initial_seq
 ```
-```
+```python
 Output:
 initial sequence indexes: (array([ 0,  0,  0, ..., 24, 24, 24]), array([ 0,  1,  2, ..., 47, 48, 49]))
 ```
@@ -112,7 +130,7 @@ ax1.imshow(modified_seq)
 ax1.set_title("init seq removed")
 ```
 * Save a image to a file
-```
+```python
 plt.savefig("/path/to/file")
 ```
 ![Generated image](https://github.com/jetxeberria/python/blob/master/image.jpg)
@@ -140,7 +158,7 @@ Automatically there is gonna be opened a web page with the contents of that dire
 ## Modules
 ### Find module in disk
 #### Non-built-in modules: 
-```
+```python
 import module
 import inspect
 inspect.getfile(module)
@@ -148,12 +166,12 @@ inspect.getfile(module)
 Usually it is in: "/usr/local/lib/python2.7/dist-packages/module/\_\_init\_\_.pyc"
 
 #### Built-in modules:
-```
+```python
 import datetime
 import inspect
 inspect.getfile(datetime)
 ```
-```
+```python
 Output:
 > TypeError: <module 'datetime' (built-in)> is a built-in module
 ```
@@ -162,7 +180,7 @@ Output:
 
 ### Environment
 * *sys.path* is a variable of module *sys* that contains the list of directories which will be searched for modules at runtime
-```
+```python
 import sys
 sys.path
 ```
@@ -172,7 +190,7 @@ sys.path
 python -c 'import sys; print "\n".join(sys.path)'
 ```
 * Check which modules are built in by typing in Python or Ipython:
-```
+```python
 import sys
 sys.builtin_module_names
 ```
