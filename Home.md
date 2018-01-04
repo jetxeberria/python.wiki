@@ -1,3 +1,24 @@
+**Index**:
+* [Python](https://github.com/jetxeberria/python/wiki#python)
+  * [Usage](https://github.com/jetxeberria/python/wiki#usage)
+    * [Import](https://github.com/jetxeberria/python/wiki#import)
+  * [Libraries](https://github.com/jetxeberria/python/wiki#libraries)
+    * [SciPy](https://github.com/jetxeberria/python/wiki#scipy-web)
+      * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
+      * [Matplotlib](https://github.com/jetxeberria/python/wiki#matplotlib-api-reference)
+      * [Numpy](https://github.com/jetxeberria/python/wiki#numpy-api-reference)
+    * [Skimage](https://github.com/jetxeberria/python/wiki#skimage-api-reference)
+  * [Utilities](https://github.com/jetxeberria/python/wiki#utilities)
+    * [Use of Jupyter](https://github.com/jetxeberria/python/wiki#use-of-jupyter)
+  * [Modules](https://github.com/jetxeberria/python/wiki#modules)
+    * [Find modules in disk](https://github.com/jetxeberria/python/wiki#find-module-in-disk)
+      * [Non built-in modules](https://github.com/jetxeberria/python/wiki#non-built-in-modules)
+      * [Built-in modules](https://github.com/jetxeberria/python/wiki#built-in-modules)
+    * [Environment](https://github.com/jetxeberria/python/wiki#environment)
+  * [Tutorials](https://github.com/jetxeberria/python/wiki#tutorials)
+
+____
+
 Welcome to the python wiki!
 
 # Python
@@ -44,11 +65,11 @@ SciPy is a Python-based ecosystem of open-source software for mathematics, scien
 | Simpy | Symbolic mathematics |
 | Pandas | Data structures & analysis |
 
-### SciPy Library. [API Reference](https://docs.scipy.org/doc/scipy/reference/)
+#### SciPy Library. [API Reference](https://docs.scipy.org/doc/scipy/reference/)
 SciPy imports all the functions from the NumPy namespace, and in addition provides subpackages: More fully-featured versions of the linear algebra modules, as well as many other numerical algorithms.
 
 
-### Matplotlib. [API Reference](https://matplotlib.org/api/index.html)
+#### Matplotlib. [API Reference](https://matplotlib.org/api/index.html)
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
 - Pyplot, start suggested configuration
 ```python
@@ -88,7 +109,7 @@ ax3.set_title('cmap = Greens')
 plt.show()
 ```
 
-### Numpy. [API Reference](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
+#### Numpy. [API Reference](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
 Easy treatment of arrays
 - To create arrays
 ```python
