@@ -18,11 +18,37 @@ For multiple modules
 ```python
 from matplotlib import pyplot as plt, colors as clr, dates
 ```
- 
+In general, it is recommended to import functions from submodule namespaces.
+```python
+# first form
+from scipy import stats
+stats.lomax(...)
+
+# second form
+from scipy.stats import distributions
+distributions.lomax(...)
+```
+Second form is preferred.
 
 ## Libraries
 
-### Matplotlib
+### SciPy. [Web](https://www.scipy.org/)
+SciPy is a Python-based ecosystem of open-source software for mathematics, science, and engineering,. In particular, these are some of the core packages:
+
+| Name | Description |
+| ---------- | ----------------- |
+| SciPy library | Fundamental library for scientific computing |
+| Matplotlib | Comprehensive 2D Plotting |
+| NumPy | Base N-dimensional array package |
+| IPython | Enhanced Interactive Console | 
+| Simpy | Symbolic mathematics |
+| Pandas | Data structures & analysis |
+
+### SciPy Library. [API Reference](https://docs.scipy.org/doc/scipy/reference/)
+SciPy imports all the functions from the NumPy namespace, and in addition provides subpackages: More fully-featured versions of the linear algebra modules, as well as many other numerical algorithms.
+
+
+### Matplotlib. [API Reference](https://matplotlib.org/api/index.html)
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
 - Pyplot, start suggested configuration
 ```python
@@ -62,7 +88,7 @@ ax3.set_title('cmap = Greens')
 plt.show()
 ```
 
-### Numpy
+### Numpy. [API Reference](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
 Easy treatment of arrays
 - To create arrays
 ```python
@@ -135,7 +161,9 @@ plt.savefig("/path/to/file")
 ```
 ![Generated image](https://github.com/jetxeberria/python/blob/master/image.jpg)
 
-### Skimage
+
+
+### Skimage. [API Reference](http://scikit-image.org/docs/dev/api/api.html)
 Provides a bunch of tools to manipulate pictures
 
 
