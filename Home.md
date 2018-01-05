@@ -4,6 +4,7 @@
     * [Import](https://github.com/jetxeberria/python/wiki#import)
     * [Docstrings](https://github.com/jetxeberria/python/wiki#docstrings)
     * [Help](https://github.com/jetxeberria/python/wiki#help)
+    * [IPython](https://github.com/jetxeberria/python/wiki#ipython)
   * [Libraries](https://github.com/jetxeberria/python/wiki#libraries)
     * [SciPy](https://github.com/jetxeberria/python/wiki#scipy-web)
       * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
@@ -99,6 +100,31 @@ There is also an interactive help function but doesn't seem to work well, its ac
 ```python
 help()
 ```
+
+### IPython
+Interactive-Python
+
+* Don't use IPython to save figures because of possible discrepancies between the displayed imaged and the creaeted one with *savefig*. Or %config it properly ([steps](http://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-matplotlib)).
+
+* Can run magic commands
+To get the signature and docstring of any command:
+```
+from scipy import ndimage
+ndimage.label?
+> Signature: ndimage.label(input, structure=None, output=None)
+> Docstring: ...
+```
+To get the signature and source of any command:
+```
+import numpy as np
+np.argwhere??
+> Signature: np.argwhere(a)
+> Source:   
+> def argwhere(a):
+> ...
+``` 
+
+
 
 ## Libraries
 
@@ -240,6 +266,13 @@ import numpy as np
 np.set_printoptions(threshold=numpy.nan)
 ```
 
+- **numpy.info**: To get help. A numpy/scipy-specific help system. Some ufunc (Universal Function) modules are written in C and thus are not accessible by the python's help function.
+
+```python
+import numpy as np
+np.info(np.asarray)
+```
+
 - **numpy.unique**: To count the number of elements of each value in an array
 ```python
 import numpy as np
@@ -307,7 +340,7 @@ Provides a bunch of tools to manipulate pictures
 ## Utilities
 
 ### Use of Jupyter
-* Used to create notebooks that mix code and text in an interactive mode, based on Ipython.
+* Used to create notebooks that mix code and text in an interactive mode, based on *Ipython*.
 To execute it, go to the directory where the notebooks (.ipynb) are stored and type:
 ```
 jupyter notebook
@@ -319,6 +352,14 @@ Automatically there is gonna be opened a web page with the contents of that dire
   * 1 press - Inline explanation
   * 2 press - Inline extended explanation
   * 4 press - In document full explanation
+
+* Can execute inline functions. In a terminal-based ipython running it is not possible to run this command as it is not capable of showing images.([Stackoverflow](https://stackoverflow.com/questions/42616768/matplotlib-inline-doesnt-work-on-ipython-and-jupyter-console))
+
+```python
+%matplotlib inline
+```
+
+
 
 ## Modules
 ### Find module in disk
