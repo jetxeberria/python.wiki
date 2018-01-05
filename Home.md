@@ -2,6 +2,8 @@
 * [Python](https://github.com/jetxeberria/python/wiki#python)
   * [Usage](https://github.com/jetxeberria/python/wiki#usage)
     * [Import](https://github.com/jetxeberria/python/wiki#import)
+    * [Docstrings](https://github.com/jetxeberria/python/wiki#docstrings)
+    * [Help](https://github.com/jetxeberria/python/wiki#help)
   * [Libraries](https://github.com/jetxeberria/python/wiki#libraries)
     * [SciPy](https://github.com/jetxeberria/python/wiki#scipy-web)
       * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
