@@ -23,6 +23,10 @@ Welcome to the python wiki!
 
 # Python
 
+In Python the distinction between what is the public API of a library and what are private implementation details is not always clear. The presence of underscores do mark something as private, but the absence of
+underscores do not mark something as public.
+
+
 ## Usage
 
 ### Import
@@ -51,6 +55,49 @@ distributions.lomax(...)
 ```
 Second form is preferred.
 
+### Docstrings
+Just before a function description title (def function_name():), a short explanation can be added about that function by adding a 3 quotes paragraph.
+```python
+def myfunction():
+    """ 
+    This function is an example.
+    Arguments: 
+        Input: None
+    Return: Returns the string 'hello' to the standard output.
+    """
+    print "Hello"
+```
+
+### Help
+In the python interpreter type help(object_name) to see the docstrings of that function. 
+For the above defined function:
+```python
+help(myfunction)
+```
+Opens a new page with the docstring contents of the function 'myfunction'
+```python
+> Help on function myfunction in module __main__:
+> 
+> myfunction()
+>     This function is an example.
+>     Argumentss:
+>         Input: None
+>     Return: Returns the string 'hello' to the standard output.
+> (END)
+```
+To return to the interpreter press '**q**'
+
+To see the docstrings of a module, it must be loaded in the environment, so it must be imported before calling help function
+```python
+from scipy import ndimage
+help(ndimage.label)
+```
+
+There is also an interactive help function but doesn't seem to work well, its accessed by typing in the interpreter: 
+```python
+help()
+```
+
 ## Libraries
 
 ### SciPy. [Web](https://www.scipy.org/)
@@ -67,7 +114,66 @@ SciPy is a Python-based ecosystem of open-source software for mathematics, scien
 
 #### SciPy Library. [API Reference](https://docs.scipy.org/doc/scipy/reference/)
 SciPy imports all the functions from the NumPy namespace, and in addition provides subpackages: More fully-featured versions of the linear algebra modules, as well as many other numerical algorithms.
+SciPy is organized into subpackages covering different scientific computing domains.  These are summarized in the following table:
 
+| Subpackage | Description |
+| ---------- | ----------- |
+| cluster | Clustering algorithms |
+| constants | Physical and mathematical constants | 
+| fftpack | Fast Fourier Transform routines | 
+| integrate | Integration and ordinary differential equation solvers |
+| interpolate | Interpolation and smoothing splines | 
+| io | Input and Output | 
+| linalg | Linear algebra |
+| ndimage | N-dimensional image processing |
+| odr | Orthogonal distance regression |
+| optimize | Optimization and root-finding routines | 
+| signal | Signal processing | 
+| sparse | Sparse matrices and associated routines | 
+| spatial | Spatial data structures and algorithms |
+| special | Special functions |
+| stats | Statistical distributions and functions |
+
+SciPy sub-packages must be imported separately:
+```python
+from scipy import linalg, optimize
+```
+Every submodule listed below is public.  That means that these submodules are unlikely to be renamed or changed in an incompatible way:
+
+- scipy.cluster  
+  - vq
+  - hierarchy
+- scipy.constants
+- scipy.fftpack
+- scipy.integrate
+- scipy.interpolate
+- scipy.io
+  - arff
+  - harwell_boeing
+  - idl
+  - matlab
+  - netcdf
+  - wavfile
+- scipy.linalg
+  - scipy.linalg.blas
+  - scipy.linalg.cython_blas
+  - scipy.linalg.lapack
+  - scipy.linalg.cython_lapack
+  - scipy.linalg.interpolative
+- scipy.misc
+- scipy.ndimage
+- scipy.odr
+- scipy.optimize
+- scipy.signal
+- scipy.sparse
+  - linalg
+  - csgraph
+- scipy.spatial
+  - distance
+- scipy.special
+- scipy.stats
+  - distributions
+  - mstats
 
 #### Matplotlib. [API Reference](https://matplotlib.org/api/index.html)
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
@@ -109,15 +215,24 @@ ax3.set_title('cmap = Greens')
 plt.show()
 ```
 
+* Save a image to a file
+The plots that are constructed are stored in a buffer that is clear once some specific methods are called such as plt.show() or plt.savefig(). Then, if you want to save the image in a file, you must avoid previously calling plt.show() method 
+```python
+plt.savefig("/path/to/file")
+```
+Result of the previous execution after saving the file and uploading it to git:
+
+![Image2](https://github.com/jetxeberria/python/blob/master/image2.jpg)
+
 #### Numpy. [API Reference](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
 Easy treatment of arrays
-- To create arrays
+- **numpy.array**: To create arrays
 ```python
 import numpy as np
 my_array = np.array([[False, True],[True, False]], dtype=bool)
 ```
 
-- To show full arrays
+- **numpy.set_printoptions**: To show full arrays
 ```python
 import numpy as np
 np.set_printoptions(threshold=numpy.nan)
@@ -136,8 +251,8 @@ Output:
 > unique:  [1 2 3 4 5 6 7 9]
 > counts:  [2 3 2 2 2 2 1 1]
 ```
-Note: The **numpy.unique** command only works for regular ndarrays
-- Manage lists as arrays and transpose it to a better view (from the previous example).
+Note: The numpy.unique command only works for regular ndarrays
+- **numpy.asarray**: Manage lists as arrays and transpose it to a better view (from the previous example).
 ```python
 print np.asarray((unique, counts)).T
 ```
@@ -165,21 +280,20 @@ print "initial sequence indexes: ", initial_seq
 Output:
 initial sequence indexes: (array([ 0,  0,  0, ..., 24, 24, 24]), array([ 0,  1,  2, ..., 47, 48, 49]))
 ```
-Now it can be easy to suppress that section of the sequence
+Now it can be easy to suppress that section of the sequence.
+```python
+modified_seq = linear_seq
+modified_seq[initial_seq]=0
 ```
-
+And plot it using *matplotlib*:
+```python
 fig, (ax0, ax1) = plt.subplots(1,2)
 ax0.imshow(linear_seq)
 ax0.set_title("linear sequence")
-modified_seq = linear_seq
-modified_seq[initial_seq]=0
 ax1.imshow(modified_seq)
 ax1.set_title("init seq removed")
 ```
-* Save a image to a file
-```python
-plt.savefig("/path/to/file")
-```
+
 ![Generated image](https://github.com/jetxeberria/python/blob/master/image.jpg)
 
 
