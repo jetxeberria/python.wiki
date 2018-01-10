@@ -333,8 +333,37 @@ ax1.set_title("init seq removed")
 
 
 
-### Skimage. [API Reference](http://scikit-image.org/docs/dev/api/api.html)
+### Scikit-image. [API Reference](http://scikit-image.org/docs/dev/api/api.html)
 Provides a bunch of tools to manipulate pictures
+
+### Insight Segmentation and Registration Toolkit (ITK). [API Reference (Doxygen)](https://itk.org/Doxygen413/html/index.html)
+[https://itk.org/](https://itk.org/)
+[Software Guide](https://itk.org/ItkSoftwareGuide.pdf)
+Medical image processing. Based on C++, to use it with python there are two options:
+
+- WrapITK: It is simply a step configuring the *cmake* in the building process of the ITK library from source.
+  - Access to the real ITK library functions.
+  - Complex syntax
+  - Complex installation
+[steps](https://itk.org/Wiki/ITK/WrapITKInstallLinux)
+
+- SimpleITK: It is a library on top of ITK that simplifies its use. Allows the usage with interpreted languages.
+  - Accommodation of ITK library functions.
+  - Easy syntax
+  - Installation with Package Installation for Python (pip)
+[steps](http://www.simpleitk.org/SimpleITK/resources/software.html):
+Type in terminal:
+```
+python -m pip install SimpleITK
+```
+
+#### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen100/html/)
+[http://www.simpleitk.org/](http://www.simpleitk.org/)
+Library on top of ITK that simplifies its use. Allows the usage with interpreted languages.
+Useful material in the [Documentation section](http://www.simpleitk.org/SimpleITK/help/documentation.html):
+[Getting Started](https://itk.org/Wiki/SimpleITK/GettingStarted)
+[Educational Notebooks](http://insightsoftwareconsortium.github.io/SimpleITK-Notebooks/)
+
 
 
 ## Utilities
