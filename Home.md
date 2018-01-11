@@ -10,7 +10,9 @@
       * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
       * [Matplotlib](https://github.com/jetxeberria/python/wiki#matplotlib-api-reference)
       * [Numpy](https://github.com/jetxeberria/python/wiki#numpy-api-reference)
-    * [Skimage](https://github.com/jetxeberria/python/wiki#skimage-api-reference)
+    * [Skimage](https://github.com/jetxeberria/python/wiki#scikit-image-api-reference)
+    * [ITK](https://github.com/jetxeberria/python/wiki#insight-segmentation-and-registration-toolkit-itk-api-reference-doxygen)
+    * [SimpleITK](https://github.com/jetxeberria/python/wiki#simpleitk-api-reference-doxygen)
   * [Utilities](https://github.com/jetxeberria/python/wiki#utilities)
     * [Use of Jupyter](https://github.com/jetxeberria/python/wiki#use-of-jupyter)
   * [Modules](https://github.com/jetxeberria/python/wiki#modules)
@@ -358,7 +360,7 @@ Type in terminal:
 python -m pip install SimpleITK
 ```
 
-#### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen100/html/)
+### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen100/html/)
 [http://www.simpleitk.org/](http://www.simpleitk.org/)
 Library on top of ITK that simplifies its use. Allows the usage with interpreted languages.
 Useful material in the [Documentation section](http://www.simpleitk.org/SimpleITK/help/documentation.html):
