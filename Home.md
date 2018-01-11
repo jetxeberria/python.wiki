@@ -456,3 +456,5 @@ sys.builtin_module_names
 Inspect of skimage module: [skimage-tutorials](https://github.com/scikit-image/skimage-tutorials)  
 [Youtube SciPy 2015](https://www.youtube.com/watch?v=olb7R1cuzyU&t=103s)
 
+___
+[Go up](https://github.com/jetxeberria/python/wiki)
