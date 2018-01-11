@@ -352,6 +352,7 @@ Medical image processing. Based on C++, to use it with python there are two opti
   - Easy syntax
   - Installation with Package Installation for Python (pip)
 [steps](http://www.simpleitk.org/SimpleITK/resources/software.html):
+
 Type in terminal:
 ```
 python -m pip install SimpleITK
@@ -361,10 +362,27 @@ python -m pip install SimpleITK
 [http://www.simpleitk.org/](http://www.simpleitk.org/)
 Library on top of ITK that simplifies its use. Allows the usage with interpreted languages.
 Useful material in the [Documentation section](http://www.simpleitk.org/SimpleITK/help/documentation.html):
-[Getting Started](https://itk.org/Wiki/SimpleITK/GettingStarted)
-[Educational Notebooks](http://insightsoftwareconsortium.github.io/SimpleITK-Notebooks/)
+  * [Getting Started](https://itk.org/Wiki/SimpleITK/GettingStarted)
+  * [Educational Notebooks](http://insightsoftwareconsortium.github.io/SimpleITK-Notebooks/)
 
+The common function of SimpleITK **Show** uses by default the program ImageJ to picture the images. To change the program and the extension of the output file export two environment variables in the linux terminal session:
+```
+export SITK_SHOW_EXTENSION=".png"
+export SITK_SHOW_COMMAND="/path/to/command"
+```
+I have downloaded the program Fiji (Fiji is just ImageJ) and updated it to ImageJ2, however, this program is portable, and is not installed in the computer, so the command is not found in the normal binary searching paths. 
+```
+export SITK_SHOW_EXTENSION=".png"
+export SITK_SHOW_COMMAND="/path/to/command"
+```
+Alternatively, command path can be included in the PATH environment variable, but at least command name must be updated in the SITK_SHOW_COMMAND environment variable.
+```
+export PATH=${PATH}:${HOME}/Documents/Programs/fiji/Fiji.app/
+export SITK_SHOW_COMMAND="ImageJ-linux64"
+```
+To set this two environment variables by default it is needed to modify the .bashrc file appending them.
 
+To override the default display applications for only color or 3d images, there are the SITK_SHOW_COLOR_COMMAND and SITK_SHOW_3D_COMMAND environment variables. 
 
 ## Utilities
 
