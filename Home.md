@@ -5,6 +5,7 @@
     * [Docstrings](https://github.com/jetxeberria/python/wiki#docstrings)
     * [Help](https://github.com/jetxeberria/python/wiki#help)
     * [IPython](https://github.com/jetxeberria/python/wiki#ipython)
+    * [System Interaction](https://github.com/jetxeberria/python/wiki#system-interaction)
   * [Libraries](https://github.com/jetxeberria/python/wiki#libraries)
     * [SciPy](https://github.com/jetxeberria/python/wiki#scipy-web)
       * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
@@ -126,6 +127,19 @@ np.argwhere??
 > ...
 ``` 
 
+### System interaction
+The subprocess library allows to manage operative system commands. There are several ways to use it. [See here](https://www.cyberciti.biz/faq/python-execute-unix-linux-command-examples/)
+```
+import subprocess
+p = subprocess.Popen(["ls", "-l", "/etc/resolv.conf"], stdout=subprocess.PIPE)
+output, err = p.communicate()
+print "*** Running ls -l command ***\n", output
+```
+```
+Output:
+> *** Running ls -l command ***
+> -rw-r--r-- 1 root root 157 Nov  7 15:06 /etc/resolv.conf
+```
 
 
 ## Libraries
