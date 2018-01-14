@@ -422,6 +422,10 @@ Automatically there is gonna be opened a web page with the contents of that dire
 %matplotlib inline
 ```
 
+### Slicer
+Program to visualice and treatment of 3d medical images.
+[Tutorial](https://www.slicer.org/wiki/Documentation/4.8/Training)
+
 
 
 ## Modules
