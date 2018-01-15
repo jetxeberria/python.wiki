@@ -138,6 +138,17 @@ Equivalent to shortcut:
 ```ipython
 !!ls
 ```
+Another simpler option is using the **system** command from **os** module. But you can not pass arguments to the function. 
+```
+import os
+os.system('ls')
+```
+The shortcut, however, yes accepts arguments:
+```
+!ls ../
+```
+To more detailed process, check **subprocess** module.
+
 
 ### System interaction
 The subprocess library allows to manage operative system commands. There are several ways to use it. [See here](https://www.cyberciti.biz/faq/python-execute-unix-linux-command-examples/)
