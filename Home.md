@@ -126,6 +126,18 @@ np.argwhere??
 > def argwhere(a):
 > ...
 ``` 
+* Interact with BAsic SHell using the magic function ([Source](http://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-system)):
+```ipython
+%system ls
+```
+Shortcut:
+```ipython
+%sx ls
+```
+Equivalent to shortcut:
+```ipython
+!!ls
+```
 
 ### System interaction
 The subprocess library allows to manage operative system commands. There are several ways to use it. [See here](https://www.cyberciti.biz/faq/python-execute-unix-linux-command-examples/)
