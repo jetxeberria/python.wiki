@@ -445,6 +445,9 @@ Automatically there is gonna be opened a web page with the contents of that dire
 %matplotlib inline
 ```
 
+* Include environment variables [Source](https://stackoverflow.com/questions/37890898/how-to-set-env-variable-in-jupyter-notebook)
+  * Second answer probed, bash father process environment doesn't change.
+
 ### Slicer
 Program to visualice and treatment of 3d medical images.
 [Tutorial](https://www.slicer.org/wiki/Documentation/4.8/Training)
