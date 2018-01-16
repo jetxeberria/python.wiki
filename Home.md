@@ -398,7 +398,7 @@ python -m pip install SimpleITK
 ```
 Also valid to SimpleITK: [Convert ITK Data Structures to Numpy Arrays](https://blog.kitware.com/convert-itk-data-structures-to-numpy-arrays/)
 
-### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen100/html/)
+### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen/html/)
 [http://www.simpleitk.org/](http://www.simpleitk.org/)
 Library on top of ITK that simplifies its use. Allows the usage with interpreted languages.
 Useful material in the [Documentation section](http://www.simpleitk.org/SimpleITK/help/documentation.html):
