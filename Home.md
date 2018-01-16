@@ -396,6 +396,7 @@ Type in terminal:
 ```
 python -m pip install SimpleITK
 ```
+Also valid to SimpleITK: [Convert ITK Data Structures to Numpy Arrays](https://blog.kitware.com/convert-itk-data-structures-to-numpy-arrays/)
 
 ### SimpleITK. [API Reference (Doxygen)](https://itk.org/SimpleITKDoxygen100/html/)
 [http://www.simpleitk.org/](http://www.simpleitk.org/)
@@ -422,6 +423,17 @@ export SITK_SHOW_COMMAND="ImageJ-linux64"
 To set this two environment variables by default it is needed to modify the .bashrc file appending them.
 
 To override the default display applications for only color or 3d images, there are the SITK_SHOW_COLOR_COMMAND and SITK_SHOW_3D_COMMAND environment variables. 
+
+* SimpleITK image to Numpy Array:  
+```
+import SimpleITK as sitk
+input_fname = "/path/to/image.png"
+reader = sitk.ImageFileReader()
+reader.SetFileName(input_fname)
+fname = reader.GetFileName()
+image = reader.Execute()
+image = sitk.GetArrayFromImage(image_sitk)
+```
 
 ## Utilities
 
