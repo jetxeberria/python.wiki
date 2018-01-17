@@ -291,6 +291,14 @@ Result of the previous execution after saving the file and uploading it to git:
 
 ![Image2](https://github.com/jetxeberria/python/blob/master/image2.jpg)
 
+
+* Direct saving: Save an image directly, without making a plot, just saving the array  
+```python
+from matplotlib import image as img
+linear_seq = np.linspace(0, 1, 2500).reshape((50,50))
+img.imsave("name.png", linear_seq)
+```
+
 #### Numpy. [API Reference](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
 Easy treatment of arrays
 - **numpy.array**: To create arrays
@@ -369,7 +377,6 @@ ax1.set_title("init seq removed")
 ```
 
 ![Generated image](https://github.com/jetxeberria/python/blob/master/image.jpg)
-
 
 
 ### Scikit-image. [API Reference](http://scikit-image.org/docs/dev/api/api.html)
