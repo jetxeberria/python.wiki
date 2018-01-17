@@ -325,8 +325,7 @@ np.info(np.asarray)
 import numpy as np
 my_array = np.array([[1, 2, 4, 5, 6],[3, 5, 3, 2, 7],[1, 4, 6, 2, 9]])
 unique, counts = np.unique(my_array, return_counts=True)
-print "unique: ", unique
-print "counts: ", counts
+print np.asarray((unique, counts)).T
 ```
 ```python
 Output:
