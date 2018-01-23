@@ -312,6 +312,11 @@ my_array = np.array([[False, True],[True, False]], dtype=bool)
 import numpy as np
 np.set_printoptions(threshold=numpy.nan)
 ```
+Restore default config:
+```python
+import numpy as np
+np.set_printoptions(threshold=1000)
+```
 
 - **numpy.info**: To get help. A numpy/scipy-specific help system. Some ufunc (Universal Function) modules are written in C and thus are not accessible by the python's help function.
 
