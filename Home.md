@@ -435,6 +435,11 @@ To set this two environment variables by default it is needed to modify the .bas
 
 To override the default display applications for only color or 3d images, there are the SITK_SHOW_COLOR_COMMAND and SITK_SHOW_3D_COMMAND environment variables. 
 
+Recommended:
+```
+SITK_SHOW_COMMAND="/usr/bin/eog"
+```
+
 * SimpleITK image to Numpy Array:  
 ```
 import SimpleITK as sitk
