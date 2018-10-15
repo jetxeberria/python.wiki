@@ -26,6 +26,7 @@ To Python3.5:
 ```
 #### Check installation
 ##### Run example script
+Found in [jetxeberria/python/pycuda/simpleGPUexample.py](https://github.com/jetxeberria/python/blob/master/pycuda/simpleGPUexample.py)
 ```
 cd Documents/Studies/Informatica/Python/pycuda/
 python ./simpleGPUexample.py
