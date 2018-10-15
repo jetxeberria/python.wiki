@@ -317,6 +317,20 @@ Restore default config:
 import numpy as np
 np.set_printoptions(threshold=1000)
 ```
+- **numpy.set_printoptions**: To show values with given precision, and without scientific notation for small values.
+```python
+import numpy as np
+np.set_printoptions(precision=3, suppress=True)
+mymatrix = np.random.randn(4, 4)
+print mymatrix
+```
+```
+Output:
+[[ 0.063 -0.532  1.654 -0.197]
+ [ 0.855  0.584  1.386  0.644]
+ [-1.576  0.033  0.628  1.396]
+ [ 0.343  1.116  0.661  0.367]]
+```
 
 - **numpy.info**: To get help. A numpy/scipy-specific help system. Some ufunc (Universal Function) modules are written in C and thus are not accessible by the python's help function.
 
