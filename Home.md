@@ -6,6 +6,7 @@
     * [Help](https://github.com/jetxeberria/python/wiki#help)
     * [IPython](https://github.com/jetxeberria/python/wiki#ipython)
     * [System Interaction](https://github.com/jetxeberria/python/wiki#system-interaction)
+    * [Printing Hacks](https://github.com/jetxeberria/python/wiki#printing-hacks)
   * [Libraries](https://github.com/jetxeberria/python/wiki#libraries)
     * [SciPy](https://github.com/jetxeberria/python/wiki#scipy-web)
       * [SciPy Libary](https://github.com/jetxeberria/python/wiki#scipy-library-api-reference)
@@ -162,6 +163,20 @@ print "*** Running ls -l command ***\n", output
 Output:
 > *** Running ls -l command ***
 > -rw-r--r-- 1 root root 157 Nov  7 15:06 /etc/resolv.conf
+```
+
+### Printing Hacks
+To print special unicode characters, find the code in internet and it can be printed directly
+```
+text = u'2 \u00B1 1'
+Output:
+2 (+-) 1
+```
+But if it pass through the str() function, it needs to be explicitly advised the encoding
+```
+text = '2 {simbol} 1'.format(simbol=u'\u00B1'.encode('utf-8'))
+Output:
+2 (+-) 1
 ```
 
 
