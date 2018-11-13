@@ -21,6 +21,7 @@
     * [Find modules in disk](https://github.com/jetxeberria/python/wiki#find-module-in-disk)
       * [Non built-in modules](https://github.com/jetxeberria/python/wiki#non-built-in-modules)
       * [Built-in modules](https://github.com/jetxeberria/python/wiki#built-in-modules)
+    * [See installed modules](https://github.com/jetxeberria/python/wiki#see-installed-modules)
     * [Environment](https://github.com/jetxeberria/python/wiki#environment)
   * [Tutorials](https://github.com/jetxeberria/python/wiki#tutorials)
 
@@ -533,6 +534,12 @@ Output:
 ```
 * If it has not been installed Python from source then it is not possible to locate built-in functions as they are already compiled from some .c files. The full source can be checked at Mercurial > cpython:
 [Mercurial > cpython](https://hg.python.org/cpython/file/2.7/Modules)
+
+### See installed modules
+In Ipython:
+```
+sorted(["%s==%s" % (i.key, i.version) for i in pip.get_installed_distributions()])
+```
 
 ### Environment
 * *sys.path* is a variable of module *sys* that contains the list of directories which will be searched for modules at runtime
