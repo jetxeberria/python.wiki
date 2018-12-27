@@ -7,7 +7,7 @@
   * [2. General topics](https://github.com/jetxeberria/python/wiki#2-general-topics)
   * [3. Tools](https://github.com/jetxeberria/python/wiki#3-tools)
   * [4. Libraries](https://github.com/jetxeberria/python/wiki#4-libraries)
-    * [4.1 Modules management](https://github.com/jetxeberria/python/wiki#41-modules-managament)
+    * [4.1 Modules management](https://github.com/jetxeberria/python/wiki#41-modules-management)
     * [4.2 General usage libraries](https://github.com/jetxeberria/python/wiki#42-general-usage-libraries)
     * [4.3 Specific usage libraries](https://github.com/jetxeberria/python/wiki#43-specific-usage-libraries)
   * [5. Education](https://github.com/jetxeberria/python/wiki#5-education)
