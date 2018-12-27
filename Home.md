@@ -260,12 +260,25 @@ Every submodule listed below is public.  That means that these submodules are un
 
 #### Matplotlib. [API Reference](https://matplotlib.org/api/index.html)
 - [Pyplot examples](https://matplotlib.org/examples/pylab_examples/subplots_demo.html)
+
 - Pyplot, start suggested configuration
 ```python
 from matplotlib import pyplot as plt
 plt.rcParams["image.interpolation"] = "none"
 plt.rcParams["image.cmap"] = "gray"
 ```
+- Load image
+```
+from matplotlib import image as mpimg
+img = mpimg.imread(filename)
+```
+Show loaded image
+```
+from matplotlib import pyplot as plt
+plt.imshow(img)
+plt.show()
+```
+
 
 - Pyplot, quit axis from a image:
 ```python
