@@ -36,11 +36,11 @@ underscores do not mark something as public.
 - [2.5 Printing](https://github.com/jetxeberria/python/wiki/2.-general-topics#25-printing)
   - [2.5.1 Printing hacks](https://github.com/jetxeberria/python/wiki/2.-general-topics#251-printing-hacks)
 
-## 3. [Tools](https://github.com/jetxeberria/python/wiki/3.--tools#index)
+## 3. [Tools](https://github.com/jetxeberria/python/wiki/3.-tools#index)
 
-- [3.1 Anaconda](https://github.com/jetxeberria/python/wiki/3.--tools#31-anaconda)
-- [3.2 Ipython](https://github.com/jetxeberria/python/wiki/3.--tools#32-ipython)
-- [3.3 Jupyter](https://github.com/jetxeberria/python/wiki/3.--tools#33-jupyter)
+- [3.1 Anaconda](https://github.com/jetxeberria/python/wiki/3.-tools#31-anaconda)
+- [3.2 Ipython](https://github.com/jetxeberria/python/wiki/3.-tools#32-ipython)
+- [3.3 Jupyter](https://github.com/jetxeberria/python/wiki/3.-tools#33-jupyter)
 
 ## 4. [Libraries](https://github.com/jetxeberria/python/wiki/4.-libraries#index)
 
