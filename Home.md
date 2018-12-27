@@ -50,7 +50,7 @@ underscores do not mark something as public.
 - [4.2.1 Scipy](https://github.com/jetxeberria/python/wiki/4.-libraries#421-scipy)
 - [4.2.2 Matplotlib](https://github.com/jetxeberria/python/wiki/4.-libraries#422-matplotlib)
 - [4.2.3 Numpy](https://github.com/jetxeberria/python/wiki/4.-libraries#423-numpy)
-- [4.2.4 Skimage](https://github.com/jetxeberria/python/wiki/4.-libraries#424-scikit-image-skimage)
+- [4.2.4 Scikit-image (Skimage)](https://github.com/jetxeberria/python/wiki/4.-libraries#424-scikit-image-skimage)
 - [4.2.5 PyCUDA](https://github.com/jetxeberria/python/wiki/4.-libraries#425-pycuda)
 - [4.2.6 Numba](https://github.com/jetxeberria/python/wiki/4.-libraries#426-numba)
 
